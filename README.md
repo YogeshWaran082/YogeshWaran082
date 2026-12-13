@@ -37,8 +37,8 @@
 <table width="100%">
   <tr>
     <td width="423" valign="top">
-      <img src="./assets/icons/project-portfolio.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/Yogesh_UX_Designer_Portfolio">UI/UX Designer Portfolio ↗</a></strong><br/>
-      Personal portfolio, design case studies and professional experience.<br/><sub><code>HTML · CSS · JavaScript</code></sub>
+      <img src="./assets/icons/project-portfolio.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/Yogesh-ux-portfolio">Yogesh UX Portfolio ↗</a></strong><br/>
+      Interactive UX portfolio with animated experiences and contact-form integration.<br/><sub><code>React · TypeScript · Vite · GSAP</code></sub>
     </td>
     <td width="423" valign="top">
       <img src="./assets/icons/project-ai.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/NexGEN-Platform">NexGEN Platform ↗</a></strong><br/>
