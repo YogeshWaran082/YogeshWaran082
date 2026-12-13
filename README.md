@@ -137,7 +137,7 @@
 ## <img src="./assets/icons/project-data.svg" width="29" height="29" alt="" /> CONTRIBUTION GRAPH
 
 <p align="center">
-  <a href="https://github.com/YogeshWaran082?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=YogeshWaran082&amp;bg_color=101116&amp;color=E6E7EF&amp;line=A78BFA&amp;point=C7FF32&amp;area=true&amp;hide_border=true&amp;custom_title=Yogesh%20Waran%20M%20-%20Contribution%20Activity" width="100%" alt="Yogesh Waran M — recent GitHub contribution activity graph" /></a>
+  <a href="https://github.com/YogeshWaran082?tab=overview"><img src="./assets/contribution-graph.svg" width="100%" alt="Yogesh Waran M — GitHub contribution activity snapshot, 15 November to 14 December 2026" /></a>
 </p>
 
 ## <img src="./assets/comic/bolt.svg" width="29" height="29" alt="" /> RANDOM DEV QUOTE
