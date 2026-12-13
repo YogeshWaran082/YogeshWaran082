@@ -15,7 +15,7 @@
 <table width="100%">
   <tr>
     <td width="144" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/282504742?v=4" width="112" height="112" alt="Yogesh Waran M" /><br/>
+      <img src="./assets/profile-portrait-4x5.png" width="112" height="140" alt="Yogesh Waran M" /><br/>
       <sub><strong>Chennai, India</strong></sub>
     </td>
     <td width="570" valign="middle">
