@@ -3,10 +3,13 @@
 ![Yogesh Waran M — UI/UX & Product Designer and Frontend Developer](./banner.svg)
 
 <p align="center">
-  <a href="https://yogesh-ux-designer-portfolio.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.behance.net/yogeshwaranUIUX01">Behance</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/m-yogesh-waran-b303a7282/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://www.instagram.com/yogesh.uiux/">Instagram @yogesh.uiux</a>
+  <a href="https://yogesh-ux-designer-portfolio.vercel.app/" title="View portfolio"><img src="./assets/social/portfolio.svg" width="42" height="42" alt="View portfolio" /></a>
+  &nbsp; &nbsp;
+  <a href="https://www.behance.net/yogeshwaranUIUX01" title="Behance"><img src="./assets/social/behance.svg" width="42" height="42" alt="Behance" /></a>
+  &nbsp; &nbsp;
+  <a href="https://www.linkedin.com/in/m-yogesh-waran-b303a7282/" title="Connect on LinkedIn"><img src="./assets/social/linkedin.svg" width="42" height="42" alt="Connect on LinkedIn" /></a>
+  &nbsp; &nbsp;
+  <a href="https://www.instagram.com/yogesh.uiux/" title="Instagram @yogesh.uiux"><img src="./assets/social/instagram.svg" width="42" height="42" alt="Instagram @yogesh.uiux" /></a>
 </p>
 
 <table width="100%">
@@ -158,4 +161,12 @@
   <a href="https://www.linkedin.com/in/m-yogesh-waran-b303a7282/"><img src="./assets/freelance-banner.webp" width="100%" alt="Let’s build something bold — freelance UI/UX Design &amp; Frontend Development. Let’s work together." /></a>
 </p>
 
-<p align="center"><a href="mailto:yogeshwaran.ux@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://yogesh-ux-designer-portfolio.vercel.app/">View portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/m-yogesh-waran-b303a7282/">Connect on LinkedIn</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/yogesh.uiux/">Instagram @yogesh.uiux</a></p>
+<p align="center">
+  <a href="mailto:yogeshwaran.ux@gmail.com" title="Email me"><img src="./assets/social/email.svg" width="42" height="42" alt="Email me" /></a>
+  &nbsp; &nbsp;
+  <a href="https://yogesh-ux-designer-portfolio.vercel.app/" title="View portfolio"><img src="./assets/social/portfolio.svg" width="42" height="42" alt="View portfolio" /></a>
+  &nbsp; &nbsp;
+  <a href="https://www.linkedin.com/in/m-yogesh-waran-b303a7282/" title="Connect on LinkedIn"><img src="./assets/social/linkedin.svg" width="42" height="42" alt="Connect on LinkedIn" /></a>
+  &nbsp; &nbsp;
+  <a href="https://www.instagram.com/yogesh.uiux/" title="Instagram @yogesh.uiux"><img src="./assets/social/instagram.svg" width="42" height="42" alt="Instagram @yogesh.uiux" /></a>
+</p>
