@@ -103,10 +103,17 @@
 
 ## <img src="./assets/comic/bolt.svg" width="29" height="29" alt="" /> CURRENTLY BUILDING
 
-<table>
+<table width="100%">
   <tr>
-    <td width="68" align="center"><img src="./assets/comic/document.svg" width="48" height="48" alt="" /></td>
-    <td><strong>DocVault-X</strong><br/>Exploring secure document management experiences, with a focus on usability and thoughtful product design.</td>
+    <td width="846" colspan="2" valign="top"><img src="./assets/comic/document.svg" width="42" height="42" alt="" /> &nbsp;<strong>DocVault-X</strong><br/>Exploring secure document management experiences, with a focus on usability and thoughtful product design.</td>
+  </tr>
+  <tr>
+    <td width="423" valign="top"><img src="./assets/comic/clothing.svg" width="42" height="42" alt="" /> &nbsp;<strong>The Archive — Clothing</strong><br/>Clothing e-commerce and custom garment design experiences.</td>
+    <td width="423" valign="top"><img src="./assets/comic/goli-soda.svg" width="42" height="42" alt="" /> &nbsp;<strong>JM’s GALATTA Goli Soda</strong><br/>Beverage brand website, product showcase and responsive shopping experience.</td>
+  </tr>
+  <tr>
+    <td width="423" valign="top"><img src="./assets/icons/project-cooling.svg" width="42" height="42" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/Muthu-Cooling-System">Muthu Cooling System ↗</a></strong><br/>Professional AC and HVAC services website, bookings and enquiries.</td>
+    <td width="423" valign="top"><img src="./assets/comic/cake.svg" width="42" height="42" alt="" /> &nbsp;<strong>ICB Delights</strong><br/>Cake shop e-commerce, custom cake orders and personalized gifting experiences.</td>
   </tr>
 </table>
 
