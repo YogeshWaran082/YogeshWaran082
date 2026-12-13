@@ -27,6 +27,10 @@
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/YogeshWaran082?tab=overview#js-contribution-activity"><img src="./assets/contribution-heatmap.svg" width="100%" alt="285 contributions in the last year — GitHub contribution heatmap snapshot, 14 December 2026" /></a>
+</p>
+
 ## <img src="./assets/comic/spark.svg" width="29" height="29" alt="" /> FEATURED PROJECTS
 
 <table width="100%">
