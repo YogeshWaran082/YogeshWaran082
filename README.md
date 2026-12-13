@@ -9,10 +9,21 @@
   <a href="https://www.instagram.com/yogesh.uiux/">Instagram @yogesh.uiux</a>
 </p>
 
-<table>
+<table width="100%">
   <tr>
-    <td width="112" align="center" valign="middle"><img src="https://avatars.githubusercontent.com/u/282504742?v=4" width="96" height="96" alt="Yogesh Waran M" /></td>
-    <td valign="middle"><strong>HEY, I'M YOGESH!</strong><br/>Chennai-based UI/UX &amp; Product Designer, Frontend Developer and freelancer. I bring design thinking and frontend development together to create accessible, intuitive digital experiences.</td>
+    <td width="144" align="center" valign="middle">
+      <img src="https://avatars.githubusercontent.com/u/282504742?v=4" width="112" height="112" alt="Yogesh Waran M" /><br/>
+      <sub><strong>Chennai, India</strong></sub>
+    </td>
+    <td width="570" valign="middle">
+      <strong>✦ HEY, I'M YOGESH!</strong><br/>
+      <strong>UI/UX &amp; Product Designer · Frontend Developer</strong><br/>
+      Turning ideas into intuitive, accessible digital products through design thinking and frontend development.<br/><br/>
+      <img src="./assets/comic/bolt.svg" width="18" height="18" alt="" /> &nbsp;<a href="mailto:yogeshwaran.ux@gmail.com"><strong>Available for freelance projects</strong></a>
+    </td>
+    <td width="132" align="center" valign="middle">
+      <img src="./assets/comic/intro-accent.svg" width="112" height="112" alt="" />
+    </td>
   </tr>
 </table>
 
@@ -57,14 +68,14 @@
 
 **Open to freelance projects &amp; creative collaborations.**
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top"><img src="./assets/comic/pencil.svg" width="38" height="38" alt="" /> &nbsp;<strong>UI/UX & Product Design</strong><br/>Research, user flows, wireframes and high-fidelity interfaces.</td>
-    <td width="50%" valign="top"><img src="./assets/comic/monitor.svg" width="38" height="38" alt="" /> &nbsp;<strong>Responsive Website Development</strong><br/>Portfolio, business and product websites.</td>
+    <td width="423" valign="top"><img src="./assets/comic/pencil.svg" width="38" height="38" alt="" /> &nbsp;<strong>UI/UX & Product Design</strong><br/>Research, user flows, wireframes and high-fidelity interfaces.</td>
+    <td width="423" valign="top"><img src="./assets/comic/monitor.svg" width="38" height="38" alt="" /> &nbsp;<strong>Responsive Website Development</strong><br/>Portfolio, business and product websites.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="./assets/comic/layers.svg" width="38" height="38" alt="" /> &nbsp;<strong>SaaS & Dashboard Design</strong><br/>Clear, scalable product and data interfaces.</td>
-    <td width="50%" valign="top"><img src="./assets/comic/prototype.svg" width="38" height="38" alt="" /> &nbsp;<strong>Design Systems & Prototyping</strong><br/>Reusable components, accessible patterns and interactive prototypes.</td>
+    <td width="423" valign="top"><img src="./assets/comic/layers.svg" width="38" height="38" alt="" /> &nbsp;<strong>SaaS & Dashboard Design</strong><br/>Clear, scalable product and data interfaces.</td>
+    <td width="423" valign="top"><img src="./assets/comic/prototype.svg" width="38" height="38" alt="" /> &nbsp;<strong>Design Systems & Prototyping</strong><br/>Reusable components, accessible patterns and interactive prototypes.</td>
   </tr>
 </table>
 
