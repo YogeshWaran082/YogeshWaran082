@@ -89,35 +89,35 @@
 
 **Frontend &amp; development**
 
-<table>
+<table width="100%">
   <tr>
-    <td width="16%" align="center"><img src="./assets/icons/figma.svg" width="36" height="36" alt="" /><br/><sub><strong>Figma</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/html.svg" width="36" height="36" alt="" /><br/><sub><strong>HTML</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/css.svg" width="36" height="36" alt="" /><br/><sub><strong>CSS</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/javascript.svg" width="36" height="36" alt="" /><br/><sub><strong>JavaScript</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/typescript.svg" width="36" height="36" alt="" /><br/><sub><strong>TypeScript</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/react.svg" width="36" height="36" alt="" /><br/><sub><strong>React</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/figma.svg" width="36" height="36" alt="" /><br/><sub><strong>Figma</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/html.svg" width="36" height="36" alt="" /><br/><sub><strong>HTML</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/css.svg" width="36" height="36" alt="" /><br/><sub><strong>CSS</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/javascript.svg" width="36" height="36" alt="" /><br/><sub><strong>JavaScript</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/typescript.svg" width="36" height="36" alt="" /><br/><sub><strong>TypeScript</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/react.svg" width="36" height="36" alt="" /><br/><sub><strong>React</strong></sub></td>
   </tr>
   <tr>
-    <td width="16%" align="center"><img src="./assets/icons/tailwind.svg" width="36" height="36" alt="" /><br/><sub><strong>Tailwind</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/vite.svg" width="36" height="36" alt="" /><br/><sub><strong>Vite</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/git.svg" width="36" height="36" alt="" /><br/><sub><strong>Git</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/github.svg" width="36" height="36" alt="" /><br/><sub><strong>GitHub</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/icons/vercel.svg" width="36" height="36" alt="" /><br/><sub><strong>Vercel</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/comic/code.svg" width="36" height="36" alt="" /><br/><sub><strong>Responsive UI</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/tailwind.svg" width="36" height="36" alt="" /><br/><sub><strong>Tailwind</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/vite.svg" width="36" height="36" alt="" /><br/><sub><strong>Vite</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/git.svg" width="36" height="36" alt="" /><br/><sub><strong>Git</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/github.svg" width="36" height="36" alt="" /><br/><sub><strong>GitHub</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/icons/vercel.svg" width="36" height="36" alt="" /><br/><sub><strong>Vercel</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/comic/code.svg" width="36" height="36" alt="" /><br/><sub><strong>Responsive UI</strong></sub></td>
   </tr>
 </table>
 
 ## <img src="./assets/comic/pencil.svg" width="29" height="29" alt="" /> MY DESIGN PROCESS
 
-<table>
+<table width="100%">
   <tr>
-    <td width="16%" align="center"><img src="./assets/comic/search.svg" width="36" height="36" alt="" /><br/><sub><strong>Discover</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/comic/define.svg" width="36" height="36" alt="" /><br/><sub><strong>Define</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/comic/pencil.svg" width="36" height="36" alt="" /><br/><sub><strong>Design</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/comic/prototype.svg" width="36" height="36" alt="" /><br/><sub><strong>Prototype</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/comic/code.svg" width="36" height="36" alt="" /><br/><sub><strong>Develop</strong></sub></td>
-    <td width="16%" align="center"><img src="./assets/comic/iterate.svg" width="36" height="36" alt="" /><br/><sub><strong>Iterate</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/comic/search.svg" width="36" height="36" alt="" /><br/><sub><strong>Discover</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/comic/define.svg" width="36" height="36" alt="" /><br/><sub><strong>Define</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/comic/pencil.svg" width="36" height="36" alt="" /><br/><sub><strong>Design</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/comic/prototype.svg" width="36" height="36" alt="" /><br/><sub><strong>Prototype</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/comic/code.svg" width="36" height="36" alt="" /><br/><sub><strong>Develop</strong></sub></td>
+    <td width="141" align="center"><img src="./assets/comic/iterate.svg" width="36" height="36" alt="" /><br/><sub><strong>Iterate</strong></sub></td>
   </tr>
 </table>
 
