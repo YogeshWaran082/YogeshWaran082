@@ -18,33 +18,33 @@
 
 ## <img src="./assets/comic/spark.svg" width="29" height="29" alt="" /> FEATURED PROJECTS
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="423" valign="top">
       <img src="./assets/icons/project-portfolio.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/Yogesh_UX_Designer_Portfolio">UI/UX Designer Portfolio ↗</a></strong><br/>
       Personal portfolio, design case studies and professional experience.<br/><sub><code>HTML · CSS · JavaScript</code></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="423" valign="top">
       <img src="./assets/icons/project-ai.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/NexGEN-Platform">NexGEN Platform ↗</a></strong><br/>
       AI SaaS platform with a browser extension.<br/><sub><code>TypeScript · AI SaaS</code></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="423" valign="top">
       <img src="./assets/icons/project-video.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/Suraya-Cinematic-Portfolio">Suraya Cinematic ↗</a></strong><br/>
       Cinematic video portfolio and content showcase.<br/><sub><code>React · Vite · Tailwind CSS</code></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="423" valign="top">
       <img src="./assets/icons/project-cooling.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/Muthu-Cooling-System">Muthu Cooling System ↗</a></strong><br/>
       HVAC service website, bookings and enquiries.<br/><sub><code>TypeScript · Business website</code></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="423" valign="top">
       <img src="./assets/icons/project-data.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/INDHURAJ---DataAnalyst">Indhuraj — Data Analyst ↗</a></strong><br/>
       Data analyst portfolio project.<br/><sub><code>CSS · Portfolio</code></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="423" valign="top">
       <img src="./assets/icons/project-code.svg" width="40" height="40" alt="" /> &nbsp;<strong><a href="https://github.com/YogeshWaran082/Tamizh-Portfolio">Tamizh Portfolio ↗</a></strong><br/>
       Personal portfolio website.<br/><sub><code>JavaScript · Portfolio</code></sub>
     </td>
