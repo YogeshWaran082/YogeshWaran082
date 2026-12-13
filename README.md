@@ -75,12 +75,23 @@
 
 <table width="100%">
   <tr>
-    <td width="423" valign="top"><img src="./assets/comic/pencil.svg" width="38" height="38" alt="" /> &nbsp;<strong>UI/UX & Product Design</strong><br/>Research, user flows, wireframes and high-fidelity interfaces.</td>
-    <td width="423" valign="top"><img src="./assets/comic/monitor.svg" width="38" height="38" alt="" /> &nbsp;<strong>Responsive Website Development</strong><br/>Portfolio, business and product websites.</td>
+    <td width="423" valign="top"><img src="./assets/comic/pencil.svg" width="38" height="38" alt="" /> &nbsp;<strong>UI/UX &amp; Product Design</strong><br/>Research, user flows, wireframes and high-fidelity interfaces.</td>
+    <td width="423" valign="top"><img src="./assets/comic/monitor.svg" width="38" height="38" alt="" /> &nbsp;<strong>Website Development</strong><br/>Responsive portfolio, business and product websites.</td>
   </tr>
   <tr>
-    <td width="423" valign="top"><img src="./assets/comic/layers.svg" width="38" height="38" alt="" /> &nbsp;<strong>SaaS & Dashboard Design</strong><br/>Clear, scalable product and data interfaces.</td>
-    <td width="423" valign="top"><img src="./assets/comic/prototype.svg" width="38" height="38" alt="" /> &nbsp;<strong>Design Systems & Prototyping</strong><br/>Reusable components, accessible patterns and interactive prototypes.</td>
+    <td width="423" valign="top"><img src="./assets/comic/layers.svg" width="38" height="38" alt="" /> &nbsp;<strong>SaaS &amp; Dashboard Design</strong><br/>Clear, scalable product and data interfaces.</td>
+    <td width="423" valign="top"><img src="./assets/comic/prototype.svg" width="38" height="38" alt="" /> &nbsp;<strong>Design Systems &amp; Prototyping</strong><br/>Reusable components, accessible patterns and interactive prototypes.</td>
+  </tr>
+  <tr>
+    <td width="423" valign="top"><img src="./assets/comic/photo-edit.svg" width="38" height="38" alt="" /> &nbsp;<strong>Photo Editing</strong><br/>Creative retouching, color grading and image enhancement.</td>
+    <td width="423" valign="top"><img src="./assets/comic/video-edit.svg" width="38" height="38" alt="" /> &nbsp;<strong>Video Editing</strong><br/>Reels, promo videos, cinematic edits and social media content.</td>
+  </tr>
+  <tr>
+    <td width="423" valign="top"><img src="./assets/comic/brand-design.svg" width="38" height="38" alt="" /> &nbsp;<strong>Brand Designing</strong><br/>Logo concepts, visual identities and cohesive brand assets.</td>
+    <td width="423" valign="top"><img src="./assets/comic/poster-design.svg" width="38" height="38" alt="" /> &nbsp;<strong>Poster Designing</strong><br/>Promotional posters, campaign creatives and social media designs.</td>
+  </tr>
+  <tr>
+    <td width="846" colspan="2" valign="top"><img src="./assets/comic/ai-ugc.svg" width="38" height="38" alt="" /> &nbsp;<strong>AI UGC Ad Videos</strong><br/>AI-assisted UGC-style ads, product storytelling and social-ready video creatives.</td>
   </tr>
 </table>
 
