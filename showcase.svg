@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="306" viewBox="0 0 1200 306" role="img" aria-labelledby="title desc">
+<title id="title">Selected public projects</title><desc id="desc">Original conceptual illustrated cards for the UI/UX portfolio, NexGEN Platform, Suraya Cinematic Portfolio and Muthu Cooling System. Illustrations are not application screenshots.</desc>
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#11131B" opacity=".15"/></pattern></defs>
+<rect width="1200" height="306" fill="#141720" rx="20"/>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold">
+  <!-- Portfolio -->
+  <g transform="translate(16 16)">
+    <rect width="280" height="274" rx="16" fill="#222631" stroke="#343947" stroke-width="2"/>
+    <rect x="8" y="8" width="264" height="184" rx="11" fill="#C7FB36"/>
+    <rect x="8" y="8" width="264" height="184" rx="11" fill="url(#dots)"/>
+    <g transform="translate(32 36) rotate(-5 106 70)" stroke="#141720" stroke-linejoin="round" stroke-width="5">
+      <rect width="212" height="138" rx="13" fill="#F8F6EE"/>
+      <path d="M0 25H212" fill="none"/><circle cx="14" cy="13" r="3" fill="#141720"/><circle cx="25" cy="13" r="3" fill="#141720"/>
+      <rect x="12" y="37" width="77" height="89" rx="6" fill="#733CFA"/>
+      <path d="M27 62h45M27 77h30M27 92h41" stroke="#F8F6EE" stroke-width="4" stroke-linecap="round"/>
+      <rect x="101" y="37" width="98" height="42" rx="6" fill="#55CBFF"/><rect x="101" y="88" width="45" height="38" rx="6" fill="#F7CA53"/><rect x="154" y="88" width="45" height="38" rx="6" fill="#F8A7D3"/>
+    </g>
+    <path d="M230 25l11 16 17-5-9 15 9 13-20-3-8 15-3-18-18-6 16-9Z" fill="#F8F6EE" stroke="#141720" stroke-width="3"/>
+    <text x="14" y="222" font-size="21" fill="#F9FAFB">UI/UX PORTFOLIO</text>
+    <text x="14" y="248" font-size="17" font-weight="normal" fill="#BFC6D1">Product design · Web</text>
+  </g>
+  <!-- AI SaaS -->
+  <g transform="translate(312 16)">
+    <rect width="280" height="274" rx="16" fill="#222631" stroke="#343947" stroke-width="2"/>
+    <rect x="8" y="8" width="264" height="184" rx="11" fill="#733CFA"/>
+    <rect x="8" y="8" width="264" height="184" rx="11" fill="url(#dots)"/>
+    <ellipse cx="140" cy="101" rx="109" ry="42" transform="rotate(-24 140 101)" fill="none" stroke="#DCCBFF" stroke-width="4" stroke-dasharray="9 7"/>
+    <g stroke="#171922" stroke-width="5" stroke-linejoin="round"><path d="M140 31 206 67 140 108 74 67Z" fill="#F7CA53"/><path d="M74 67 140 108 140 171 74 129Z" fill="#53CBFF"/><path d="M140 108 206 67 206 129 140 171Z" fill="#C7FB36"/></g>
+    <circle cx="49" cy="146" r="12" fill="#F8F6EE" stroke="#171922" stroke-width="3"/><circle cx="231" cy="52" r="9" fill="#F8F6EE"/>
+    <path d="M226 138v22m-11-11h22M51 41v22M40 52h22" stroke="#F8F6EE" stroke-width="4" stroke-linecap="round"/>
+    <text x="14" y="222" font-size="21" fill="#F9FAFB">NEXGEN PLATFORM</text>
+    <text x="14" y="248" font-size="17" font-weight="normal" fill="#BFC6D1">AI SaaS · TypeScript</text>
+  </g>
+  <!-- Cinema -->
+  <g transform="translate(608 16)">
+    <rect width="280" height="274" rx="16" fill="#222631" stroke="#343947" stroke-width="2"/>
+    <rect x="8" y="8" width="264" height="184" rx="11" fill="#F38A52"/>
+    <rect x="8" y="8" width="264" height="184" rx="11" fill="url(#dots)"/>
+    <g transform="translate(39 32) rotate(5 99 70)" stroke="#141720" stroke-linejoin="round" stroke-width="5">
+      <rect x="0" y="32" width="202" height="113" rx="10" fill="#25233E"/>
+      <path d="M0 32 190 4 197 32 5 60Z" fill="#F8F6EE"/>
+      <path d="M34 27 50 50M80 20 96 42M126 13 142 36M172 6 188 29" stroke="#141720" stroke-width="13"/>
+      <circle cx="101" cy="96" r="33" fill="#C7FB36"/><path d="M93 77 117 96 93 115Z" fill="#141720" stroke="none"/>
+    </g>
+    <path d="M30 35 37 21 46 36M227 156 246 147 239 171" fill="none" stroke="#F8F6EE" stroke-width="4" stroke-linecap="round"/>
+    <text x="14" y="222" font-size="21" fill="#F9FAFB">SURAYA CINEMA</text>
+    <text x="14" y="248" font-size="17" font-weight="normal" fill="#BFC6D1">Creative portfolio · React</text>
+  </g>
+  <!-- HVAC -->
+  <g transform="translate(904 16)">
+    <rect width="280" height="274" rx="16" fill="#222631" stroke="#343947" stroke-width="2"/>
+    <rect x="8" y="8" width="264" height="184" rx="11" fill="#53CBFF"/>
+    <rect x="8" y="8" width="264" height="184" rx="11" fill="url(#dots)"/>
+    <g transform="translate(37 39)" stroke="#141720" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="0" width="207" height="95" rx="13" fill="#F8F6EE"/>
+      <path d="M16 68H191M24 82H183" stroke="#141720" stroke-width="3"/>
+      <circle cx="175" cy="28" r="5" fill="#C7FB36" stroke-width="2"/>
+      <path d="M55 110Q40 126 57 144M105 110Q90 126 106 144M155 110Q140 126 157 144" fill="none" stroke="#F8F6EE" stroke-width="7"/>
+    </g>
+    <g transform="translate(236 31)" stroke="#141720" stroke-width="3" stroke-linecap="round" fill="none"><path d="M0-17V17M-15 9 15-9M-15-9 15 9M-5-12 0-7 5-12M-5 12 0 7 5 12"/></g>
+    <text x="14" y="222" font-size="21" fill="#F9FAFB">MUTHU COOLING</text>
+    <text x="14" y="248" font-size="17" font-weight="normal" fill="#BFC6D1">Business website · UX</text>
+  </g>
+</g></svg>
