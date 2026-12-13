@@ -1,4 +1,4 @@
-<!-- GitHub-native comic-inspired portfolio. Original hero retained; other sections use editable text, tables and compact transparent SVG icons. -->
+<!-- GitHub-native comic-inspired portfolio. Original hero and freelance footer banners; other sections use editable text, tables and compact transparent SVG icons. -->
 
 ![Yogesh Waran M — UI/UX & Product Designer and Frontend Developer](./banner.svg)
 
@@ -126,4 +126,6 @@
 ---
 
 <p align="center"><strong>Design with purpose. Build with passion.</strong></p>
-<p align="center"><sub>See my live contributions and pinned repositories below.</sub></p>
+[![Let’s build something bold — freelance UI/UX Design & Frontend Development. Let’s work together.](./assets/freelance-banner.webp)](https://www.linkedin.com/in/m-yogesh-waran-b303a7282/)
+
+<p align="center"><a href="mailto:yogeshwaran.ux@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://yogesh-ux-designer-portfolio.vercel.app/">View portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/m-yogesh-waran-b303a7282/">Connect on LinkedIn</a></p>
