@@ -10,7 +10,7 @@
   <rect width="1200" height="420" fill="#101219"/>
   <path d="M0 0H430L380 38 200 46 62 105 0 92Z" fill="#7038FA"/>
   <path d="M1200 0H1064L1094 43 1175 63 1200 116Z" fill="#F7CA53"/>
-  <path d="M0 361 45 345 127 366 175 420H0Z" fill="#42BCFF"/>
+  <path d="M0 402 28 389 74 404 99 420H0Z" fill="#42BCFF"/>
   <path d="M1200 304 1160 288 1110 335 1070 420H1200Z" fill="#A2F61B"/>
   <path d="M688 5H1196V420H687Z" fill="url(#dots)"/>
   <path d="M832 64Q942 12 1061 83Q1168 168 1101 275Q1047 362 906 361Q763 342 721 235Q684 135 832 64Z" fill="#713CF1" opacity=".24"/>
@@ -28,7 +28,7 @@
   <g font-family="Arial,Helvetica,sans-serif">
     <g transform="translate(64 55) rotate(-4)">
       <rect x="-10" y="-21" width="148" height="39" rx="5" fill="#C7FB36"/>
-      <text x="2" y="7" font-size="24" font-weight="900" fill="#151719" letter-spacing="1">HEY, I'M!</text>
+      <text x="2" y="7" font-size="24" font-weight="900" fill="#151719" letter-spacing="1">HEY, I'M</text>
     </g>
     <text x="57" y="148" font-size="88" font-weight="900" letter-spacing="-5" font-style="italic" fill="#F9F8F0">YOGESH</text>
     <text x="58" y="232" font-size="88" font-weight="900" letter-spacing="-5" font-style="italic" fill="#F9F8F0">WARAN M</text>
