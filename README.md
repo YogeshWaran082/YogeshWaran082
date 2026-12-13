@@ -134,6 +134,18 @@
 
 <p align="center"><sub>Discover → Define → Design → Prototype → Develop → Iterate</sub></p>
 
+## <img src="./assets/icons/project-data.svg" width="29" height="29" alt="" /> CONTRIBUTION GRAPH
+
+<p align="center">
+  <a href="https://github.com/YogeshWaran082?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=YogeshWaran082&amp;bg_color=101116&amp;color=E6E7EF&amp;line=A78BFA&amp;point=C7FF32&amp;area=true&amp;hide_border=true&amp;custom_title=Yogesh%20Waran%20M%20-%20Contribution%20Activity" width="100%" alt="Yogesh Waran M — recent GitHub contribution activity graph" /></a>
+</p>
+
+## <img src="./assets/comic/bolt.svg" width="29" height="29" alt="" /> RANDOM DEV QUOTE
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=monokai&amp;border=true" width="100%" alt="Random developer quote" />
+</p>
+
 ---
 
 <p align="center"><strong>Design with purpose. Build with passion.</strong></p>
