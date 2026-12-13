@@ -137,6 +137,9 @@
 ---
 
 <p align="center"><strong>Design with purpose. Build with passion.</strong></p>
-[![Let’s build something bold — freelance UI/UX Design & Frontend Development. Let’s work together.](./assets/freelance-banner.webp)](https://www.linkedin.com/in/m-yogesh-waran-b303a7282/)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/m-yogesh-waran-b303a7282/"><img src="./assets/freelance-banner.webp" width="100%" alt="Let’s build something bold — freelance UI/UX Design &amp; Frontend Development. Let’s work together." /></a>
+</p>
 
 <p align="center"><a href="mailto:yogeshwaran.ux@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://yogesh-ux-designer-portfolio.vercel.app/">View portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/m-yogesh-waran-b303a7282/">Connect on LinkedIn</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/yogesh.uiux/">Instagram @yogesh.uiux</a></p>
