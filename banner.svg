@@ -1,34 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Yogesh Waran M — Product Designer and Frontend Developer</title>
-  <desc id="desc">Dark navy and violet professional profile banner with an abstract layered interface motif.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1020"/><stop offset="1" stop-color="#20134A"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#6D28D9"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#8B5CF6" stop-opacity=".26"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C4B5FD" stroke-opacity=".07"/></pattern>
-  </defs>
-  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
-  <ellipse cx="1000" cy="160" rx="270" ry="210" fill="url(#glow)"/>
-  <rect x="46" y="45" width="6" height="230" rx="3" fill="url(#accent)"/>
-  <g font-family="Inter,Segoe UI,Arial,sans-serif">
-    <text x="75" y="78" font-size="15" letter-spacing="4" font-weight="700" fill="#C4B5FD">DESIGN + DEVELOPMENT</text>
-    <text x="73" y="146" font-size="58" letter-spacing="-2" font-weight="750" fill="#FFFFFF">Yogesh Waran M</text>
-    <text x="77" y="194" font-size="27" font-weight="600" fill="#C4B5FD">Product Designer &amp; Frontend Developer</text>
-    <text x="77" y="229" font-size="19" fill="#CBD5E1">Designing intuitive experiences. Building with purpose.</text>
-    <circle cx="84" cy="265" r="5" fill="#6EE7B7"/>
-    <text x="99" y="271" font-size="15" fill="#A5B4FC">Chennai, India  ·  Open to collaboration</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Yogesh Waran M — UI/UX, Product Design and Frontend Development</title>
+<desc id="desc">An original comic-inspired profile banner with an illustrated designer at a laptop, violet and lime accents, and bold hand-lettered typography.</desc>
+<defs>
+  <clipPath id="frame"><rect width="1200" height="420" rx="22"/></clipPath>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.7" fill="#FCFCF3" opacity=".15"/></pattern>
+  <linearGradient id="hoodie" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A855F7"/><stop offset="1" stop-color="#6135F5"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="420" fill="#101219"/>
+  <path d="M0 0H430L380 38 200 46 62 105 0 92Z" fill="#7038FA"/>
+  <path d="M1200 0H1064L1094 43 1175 63 1200 116Z" fill="#F7CA53"/>
+  <path d="M0 361 45 345 127 366 175 420H0Z" fill="#42BCFF"/>
+  <path d="M1200 304 1160 288 1110 335 1070 420H1200Z" fill="#A2F61B"/>
+  <path d="M688 5H1196V420H687Z" fill="url(#dots)"/>
+  <path d="M832 64Q942 12 1061 83Q1168 168 1101 275Q1047 362 906 361Q763 342 721 235Q684 135 832 64Z" fill="#713CF1" opacity=".24"/>
+  <!-- Graphic stickers -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M678 92Q650 73 667 60L698 108M665 60 660 86" stroke="#54CBFF" stroke-width="5"/>
+    <path d="M1042 37 1048 59 1071 64 1051 78 1055 101 1034 89 1015 102 1019 78 1000 64 1025 60Z" fill="#F7CA53" stroke="#101219" stroke-width="5"/>
+    <path d="M640 340 668 318 656 351 684 342" stroke="#C7FB36" stroke-width="6"/>
+    <path d="M1123 138Q1154 111 1161 151Q1163 175 1138 168" stroke="#54CBFF" stroke-width="5"/>
+    <path d="M1122 276 1142 268 1130 297 1157 288" stroke="#F7CA53" stroke-width="5"/>
+    <path d="M482 57 494 40 507 57 522 33 531 62" stroke="#CBFF41" stroke-width="5"/>
+    <path d="M487 70 532 68" stroke="#CBFF41" stroke-width="5"/>
   </g>
-  <g transform="translate(849 58)">
-    <rect x="28" y="28" width="232" height="188" rx="22" fill="#8B5CF6" fill-opacity=".09" stroke="#8B5CF6" stroke-opacity=".35"/>
-    <rect x="14" y="14" width="232" height="188" rx="22" fill="#16152C" stroke="#8B5CF6" stroke-opacity=".55"/>
-    <rect width="232" height="188" rx="22" fill="#101529" stroke="#C4B5FD" stroke-opacity=".7"/>
-    <path d="M0 36H232" stroke="#C4B5FD" stroke-opacity=".2"/>
-    <circle cx="17" cy="18" r="4" fill="#A78BFA"/><circle cx="30" cy="18" r="4" fill="#64748B"/><circle cx="43" cy="18" r="4" fill="#64748B"/>
-    <rect x="18" y="53" width="65" height="117" rx="8" fill="#252347"/>
-    <rect x="96" y="53" width="118" height="55" rx="8" fill="url(#accent)"/>
-    <rect x="96" y="120" width="54" height="50" rx="8" fill="#28254C"/>
-    <rect x="160" y="120" width="54" height="50" rx="8" fill="#28254C"/>
-    <path d="M28 68H68M28 82H59M28 96H65M107 91L128 76L147 84L168 67L198 73" fill="none" stroke="#EDE9FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+  <!-- Editorial headline -->
+  <g font-family="Arial,Helvetica,sans-serif">
+    <g transform="translate(64 55) rotate(-4)">
+      <rect x="-10" y="-21" width="148" height="39" rx="5" fill="#C7FB36"/>
+      <text x="2" y="7" font-size="24" font-weight="900" fill="#151719" letter-spacing="1">HEY, I'M!</text>
+    </g>
+    <text x="57" y="148" font-size="88" font-weight="900" letter-spacing="-5" font-style="italic" fill="#F9F8F0">YOGESH</text>
+    <text x="58" y="232" font-size="88" font-weight="900" letter-spacing="-5" font-style="italic" fill="#F9F8F0">WARAN M</text>
+    <path d="M63 254Q253 239 526 250L519 264Q251 262 60 270Z" fill="#C7FB36"/>
+    <text x="66" y="303" font-size="26" font-weight="700" fill="#F9F8F0">UI/UX &amp; Product Designer</text>
+    <text x="66" y="337" font-size="26" font-weight="700" fill="#F9F8F0">Frontend Developer</text>
+    <circle cx="75" cy="374" r="6" fill="#C7FB36"/>
+    <text x="91" y="381" font-size="21" fill="#D8D7E2">Design with purpose. Build with passion.</text>
   </g>
+  <!-- Original mascot: designer working with a laptop -->
+  <g stroke="#101219" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M734 420Q737 345 781 300L844 278 954 278 1025 309Q1074 352 1089 420Z" fill="#F6F4EF" stroke="#F6F4EF" stroke-width="15"/>
+    <path d="M734 420Q737 345 781 300L844 278 954 278 1025 309Q1074 352 1089 420Z" fill="url(#hoodie)"/>
+    <path d="M811 301Q827 278 853 266L895 313 941 270 980 299Q968 340 919 355L895 323Q865 352 832 334Z" fill="#A87EFF"/>
+    <path d="M860 259H936V307Q905 341 863 304Z" fill="#D58B5C"/>
+    <!-- Head outline and hair -->
+    <path d="M792 156Q779 106 821 72Q849 42 903 49Q958 26 1000 78Q1036 107 1012 164L996 231Q981 279 916 292Q846 298 811 250L791 204Z" fill="#F8F6EF" stroke="#F8F6EF" stroke-width="14"/>
+    <path d="M808 165Q782 154 781 179Q780 209 813 215L823 178Z" fill="#F2AC77"/>
+    <path d="M995 164Q1029 150 1031 179Q1031 211 999 217L988 186Z" fill="#F2AC77"/>
+    <path d="M808 145Q804 92 861 86Q943 61 990 123L1000 184Q1006 245 955 275Q905 305 857 272Q815 247 812 196Z" fill="#F2AC77"/>
+    <path d="M805 160Q780 134 802 101Q780 81 805 65Q827 48 849 64Q854 34 883 42Q910 32 925 57Q958 29 978 63Q1008 52 1020 83Q1039 122 1004 155L989 121Q953 133 923 98Q907 130 868 127L835 146 827 183Z" fill="#252837"/>
+    <path d="M824 91Q854 60 883 72M945 76Q979 70 990 96" stroke="#535665" stroke-width="5" fill="none"/>
+    <!-- Glasses, eyes and smile -->
+    <path d="M836 164Q856 154 878 162M934 162Q956 151 975 165" fill="none"/>
+    <rect x="830" y="172" width="66" height="48" rx="21" fill="#F8D9AC" stroke-width="6"/>
+    <rect x="915" y="172" width="66" height="48" rx="21" fill="#F8D9AC" stroke-width="6"/>
+    <path d="M896 188Q905 181 915 188M830 183 815 175M981 184 997 172" fill="none" stroke-width="6"/>
+    <ellipse cx="865" cy="196" rx="8" ry="12" fill="#101219" stroke="none"/>
+    <ellipse cx="944" cy="196" rx="8" ry="12" fill="#101219" stroke="none"/>
+    <circle cx="868" cy="191" r="3" fill="#FFF" stroke="none"/><circle cx="947" cy="191" r="3" fill="#FFF" stroke="none"/>
+    <path d="M901 207 894 226 909 227" fill="none" stroke="#9C5739" stroke-width="4"/>
+    <path d="M876 241Q907 253 938 237Q926 271 900 266Q883 263 876 241Z" fill="#30232D" stroke-width="5"/>
+    <path d="M884 245Q910 253 930 244" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+    <path d="M848 231 859 235M952 231 963 227" fill="none" stroke="#D97E63" stroke-width="5"/>
+    <path d="M866 337 856 366M932 339 941 369" stroke="#F9F8F0" stroke-width="5"/>
+    <!-- Laptop with interface sticker -->
+    <path d="M777 347H1043L1017 420H799Z" fill="#292D3E" stroke-width="7"/>
+    <path d="M786 355H1033L1014 412H804Z" fill="#45495F" stroke-width="3"/>
+    <rect x="883" y="365" width="45" height="35" rx="10" fill="#C7FB36" stroke-width="3" transform="rotate(-8 905 382)"/>
+    <path d="M896 377 888 382 896 388M915 377 923 382 915 388M909 373 902 391" fill="none" stroke-width="3"/>
+    <path d="M789 420H1036" stroke="#F8F6EF" stroke-width="8"/>
+  </g>
+  <!-- Speech bubble and pencil nib icon -->
+  <g transform="translate(674 110) rotate(-10)">
+    <path d="M0 12Q0 0 15 0H126Q140 0 140 15V74Q140 90 123 90H87L70 111 68 90H15Q0 90 0 75Z" fill="#54CBFF" stroke="#101219" stroke-width="5"/>
+    <text x="70" y="30" font-family="Arial,sans-serif" text-anchor="middle" font-weight="900" font-size="17" fill="#101219">IDEAS</text>
+    <text x="70" y="52" font-family="Arial,sans-serif" text-anchor="middle" font-weight="900" font-size="17" fill="#101219">INTO</text>
+    <text x="70" y="74" font-family="Arial,sans-serif" text-anchor="middle" font-weight="900" font-size="17" fill="#101219">IMPACT!</text>
+  </g>
+</g>
 </svg>
