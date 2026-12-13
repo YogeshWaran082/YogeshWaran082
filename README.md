@@ -14,18 +14,16 @@
 
 <table width="100%">
   <tr>
-    <td width="144" align="center" valign="middle">
-      <img src="./assets/profile-portrait-4x5.png" width="112" height="140" alt="Yogesh Waran M" /><br/>
+    <td width="198" align="center" valign="middle">
+      <img src="./assets/comic/profile-frame.svg" width="164" height="204" alt="Yogesh Waran M — original portrait framed in neon purple and lime" /><br/>
       <sub><strong>Chennai, India</strong></sub>
     </td>
-    <td width="570" valign="middle">
-      <strong>✦ HEY, I'M YOGESH!</strong><br/>
-      <strong>UI/UX &amp; Product Designer · Frontend Developer</strong><br/>
-      Turning ideas into intuitive, accessible digital products through design thinking and frontend development.<br/><br/>
-      <img src="./assets/comic/bolt.svg" width="18" height="18" alt="" /> &nbsp;<a href="mailto:yogeshwaran.ux@gmail.com"><strong>Available for freelance projects</strong></a>
-    </td>
-    <td width="132" align="center" valign="middle">
-      <img src="./assets/comic/intro-accent.svg" width="112" height="112" alt="" />
+    <td width="648" valign="middle">
+      <img src="./assets/comic/intro-accent.svg" width="90" height="90" alt="" align="right" />
+      <h3>✦ HEY, I'M YOGESH!</h3>
+      <strong>UI/UX &amp; Product Designer · Frontend Developer</strong><br/><br/>
+      Turning ideas into accessible, intuitive digital experiences — from thoughtful product design to responsive frontend development.<br/><br/>
+      <a href="mailto:yogeshwaran.ux@gmail.com" title="Contact me for freelance work"><img src="./assets/comic/freelance-status.svg" width="218" height="34" alt="Available for freelance projects — email me" /></a>
     </td>
   </tr>
 </table>
