@@ -143,7 +143,7 @@
 ## <img src="./assets/comic/bolt.svg" width="29" height="29" alt="" /> RANDOM DEV QUOTE
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=monokai&amp;border=true" width="100%" alt="Random developer quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=github_dark&amp;border=true&amp;quoteColor=F0F2F8&amp;authorColor=B59AF9&amp;backgroundColor=161922&amp;symbolColor=C7FF32" width="100%" alt="Random developer quote" />
 </p>
 
 ---
